@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+
+# Model weights and large binaries
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Media and outputs
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.csv
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
